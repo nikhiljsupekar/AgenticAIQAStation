@@ -10,6 +10,12 @@ Jira story  ->  test plan  ->  requirement analysis  ->  test cases
 
 Each prompt creates **one file**: eight specialist agents under `.claude/agents/`, and finally a **skill** (`.claude/skills/multi-agent-qa/SKILL.md`) that conducts them. When you type `/multi-agent-qa SCRUM-1`, the skill runs the agents in order.
 
+## Open the tabbed guide in your browser
+
+**[Click here to open the interactive guide](https://htmlpreview.github.io/?https://github.com/nikhiljsupekar/AgenticAIQAStation/blob/main/MasterPrompt/student-build-guide.html)**
+
+It opens as a normal web page: one tab per prompt, a Copy button on every prompt, a progress bar, and Back/Next buttons. Nothing to install. (This link uses the free htmlpreview.github.io viewer, because GitHub itself only shows `.html` files as source code.)
+
 ## What is in this folder
 
 | File | What it is |
@@ -17,12 +23,9 @@ Each prompt creates **one file**: eight specialist agents under `.claude/agents/
 | [`student-build-guide.md`](student-build-guide.md) | The full guide as one readable page on GitHub. Every prompt is in a copyable block. |
 | [`student-build-guide.html`](student-build-guide.html) | The same guide as an **interactive tabbed page**: one tab per prompt, a Copy button, a "Check" list, a progress bar saved in your browser, and Back/Next buttons. |
 
-### How to open the tabbed page
+### Other ways to open the tabbed page
 
-GitHub shows `.html` files as source code, so you cannot use the tabs by clicking the file here. Instead:
-
-1. Open `student-build-guide.html` on GitHub and click **Download raw file** (the download icon), or clone this repo.
-2. Double-click the downloaded file. It opens in your browser. It has no dependencies and works offline.
+If the link above is ever unavailable, download `student-build-guide.html` (open it on GitHub and click **Download raw file**, or clone this repo) and double-click it. It has no dependencies and works offline.
 
 If you only want to read it, use `student-build-guide.md`. It has all the same prompts, just without the tabs.
 

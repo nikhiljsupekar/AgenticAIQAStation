@@ -521,7 +521,7 @@ function render(){
   $('#pcttxt').textContent=pct+'% complete ('+n+'/'+IDS.length+' done)';
   $('#barfill').style.width=pct+'%';
   $('#back').disabled=cur===0; $('#next').disabled=cur===IDS.length-1;
-  history.replaceState(null,'','#'+IDS[cur]);
+  try{history.replaceState(null,'','#'+IDS[cur])}catch(e){}
 }
 function go(i){cur=Math.max(0,Math.min(IDS.length-1,i));render();window.scrollTo({top:0,behavior:'smooth'})}
 $$('.tab').forEach(t=>t.onclick=()=>go(+t.dataset.idx));
